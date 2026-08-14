@@ -1,0 +1,227 @@
+
+--- Q1: SELECT/WHERE - in-stock books ---
+SELECT title, price_inr, rating
+        FROM books
+        WHERE in_stock = 1;
+
+title | price_inr | rating
+It's Only the Himalayas | 4765.44 | 2
+Full Moon over Noahâs Ark: An Odyssey to Mount Ararat and Beyond | 5214.86 | 4
+See America: A Celebration of Our National Parks & Treasured Sites | 5155.78 | 3
+Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel | 3897.17 | 2
+Under the Tuscan Sun | 3938.31 | 3
+A Summer In Europe | 4677.87 | 2
+The Great Railway Bazaar | 3221.97 | 1
+A Year in Provence (Provence #1) | 6000.84 | 4
+The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2) | 2448.66 | 1
+Neither Here nor There: Travels in Europe | 4109.23 | 3
+1,000 Places to See Before You Die | 2751.44 | 5
+Sharp Objects | 5045.01 | 4
+In a Dark, Dark Wood | 2070.96 | 1
+The Past Never Ends | 5960.75 | 4
+A Murder in Time | 1755.52 | 1
+The Murder of Roger Ackroyd (Hercule Poirot #4) | 4652.55 | 4
+The Last Mile (Amos Decker #2) | 5719.16 | 2
+That Darkness (Gardiner and Renner #1) | 1468.56 | 1
+Tastes Like Fear (DI Marnie Rome #3) | 1127.79 | 1
+A Time of Torment (Charlie Parker #14) | 5100.92 | 5
+A Study in Scarlet (Sherlock Holmes #1) | 1765.02 | 2
+Poisonous (Max Revere Novels #3) | 2827.4 | 3
+Murder at the 42nd Street Library (Raymond Ambler #1) | 5734.98 | 4
+Most Wanted | 3722.04 | 3
+Hide Away (Eve Duncan #20) | 1249.12 | 1
+Boar Island (Anna Pigeon #19) | 6275.14 | 3
+The Widow | 2875.93 | 2
+Playing with Fire | 1446.41 | 3
+What Happened on Beale Street (Secrets of the South Mysteries #2) | 2676.54 | 5
+The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1) | 5517.65 | 5
+Delivering the Truth (Quaker Midwife Mystery #1) | 2203.9 | 4
+The Mysterious Affair at Styles (Hercule Poirot #1) | 2616.4 | 4
+In the Woods (Dublin Murder Squad #1) | 4049.09 | 2
+The Silkworm (Cormoran Strike #2) | 2431.78 | 5
+The Exiled | 4583.98 | 3
+The Cuckoo's Calling (Cormoran Strike #1) | 2026.66 | 1
+Extreme Prey (Lucas Davenport #26) | 2679.7 | 3
+Career of Evil (Cormoran Strike #3) | 2607.96 | 2
+The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1) | 6087.35 | 4
+The Girl You Lost | 1296.59 | 5
+The Girl In The Ice (DCI Erika Foster #1) | 1672.18 | 3
+Blood Defense (Samantha Brinkman #1) | 2141.65 | 3
+1st to Die (Women's Murder Club #1) | 5694.89 | 1
+Tipping the Velvet | 5669.57 | 1
+Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton | 3132.3 | 3
+A Flight of Arrows (The Pathfinders #2) | 5858.42 | 5
+The House by the Lake | 3898.23 | 1
+Mrs. Houdini | 3191.38 | 5
+The Marriage of Opposites | 2962.44 | 4
+Glory over Everything: Beyond The Kitchen House | 4836.12 | 3
+Love, Lies and Spies | 2168.02 | 2
+A Paris Apartment | 4115.55 | 4
+Lilac Girls | 1823.04 | 2
+The Constant Princess (The Tudor Court #1) | 1753.41 | 3
+The Invention of Wings | 3939.37 | 1
+World Without End (The Pillars of the Earth #2) | 3478.34 | 4
+The Passion of Dolssa | 2987.76 | 5
+Girl With a Pearl Earring | 2824.24 | 1
+Voyager (Outlander #3) | 2222.89 | 5
+The Red Tent | 3762.13 | 5
+The Last Painting of Sara de Vos | 5860.52 | 2
+The Guernsey Literary and Potato Peel Pie Society | 5225.42 | 1
+Girl in the Blue Coat | 4940.56 | 2
+Between Shades of Gray | 2193.34 | 5
+While You Were Mine | 4359.26 | 5
+The Secret Healer | 3646.08 | 3
+Starlark | 2725.06 | 3
+Lost Among the Living | 2922.35 | 4
+A Spy's Devotion (The Regency Spies of London #1) | 1790.33 | 5
+The Secret Garden | 1590.94 | 4
+The Metamorphosis | 3015.19 | 1
+The Pilgrim's Progress | 5302.43 | 2
+The Hound of the Baskervilles (Sherlock Holmes #5) | 1563.51 | 2
+Little Women (Little Women #1) | 2961.38 | 4
+Gone with the Wind | 3427.7 | 3
+Candide | 6185.46 | 3
+Animal Farm | 6036.71 | 3
+Wuthering Heights | 1870.52 | 3
+The Picture of Dorian Gray | 3133.35 | 2
+The Complete Stories and Poems (The Works of Edgar Allan Poe [Cameo Edition]) | 2825.29 | 4
+Beowulf | 4045.92 | 2
+And Then There Were None | 3693.56 | 2
+The Story of Hong Gildong | 4556.54 | 4
+The Little Prince | 4791.81 | 2
+Sense and Sensibility | 3952.03 | 1
+Of Mice and Men | 4970.1 | 2
+Emma | 3474.12 | 2
+Alice in Wonderland (Alice's Adventures in Wonderland #1) | 5858.42 | 1
+A Light in the Attic | 5461.74 | 3
+The Black Maria | 5501.82 | 1
+Shakespeare's Sonnets | 2179.63 | 4
+Olio | 2519.34 | 1
+You can't bury them all: Poems | 3547.96 | 2
+Slow States of Collapse: Poems | 6046.2 | 3
+Untitled Collection: Sabbath Poems 2014 | 1505.48 | 4
+Poems That Make Grown Women Cry | 1497.04 | 4
+Night Sky with Exit Wounds | 4330.77 | 1
+salt. | 4935.29 | 4
+Quarter Life Poetry: Poems for the Young, Broke and Hangry | 5368.9 | 5
+Out of Print: City Lights Spotlight No. 14 | 5659.02 | 5
+Les Fleurs du Mal | 3063.72 | 5
+Howl and Other Poems | 4267.48 | 2
+Leave This Song Behind: Teen Poetry at Its Best | 5398.44 | 5
+The Collected Poems of W.B. Yeats (The Collected Works of W.B. Yeats #1) | 1626.81 | 5
+The Crossover | 4090.24 | 4
+Booked | 1845.2 | 5
+Twenty Love Poems and a Song of Despair | 3265.22 | 4
+
+--- Q2: ORDER BY/LIMIT - 5 most expensive books ---
+SELECT title, price_inr
+        FROM books
+        ORDER BY price_inr DESC
+        LIMIT 5;
+
+title | price_inr
+Boar Island (Anna Pigeon #19) | 6275.14
+Candide | 6185.46
+The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1) | 6087.35
+Slow States of Collapse: Poems | 6046.2
+Animal Farm | 6036.71
+
+--- Q3: DISTINCT - category list ---
+SELECT DISTINCT category_name
+        FROM categories;
+
+category_name
+Classics
+Historical Fiction
+Mystery
+Poetry
+Travel
+
+--- Q4: IN/BETWEEN - highly rated, mid-price books ---
+SELECT title, rating, price_inr
+        FROM books
+        WHERE rating IN (4, 5)
+          AND price_inr BETWEEN 1000 AND 4000;
+
+title | rating | price_inr
+1,000 Places to See Before You Die | 5 | 2751.44
+What Happened on Beale Street (Secrets of the South Mysteries #2) | 5 | 2676.54
+Delivering the Truth (Quaker Midwife Mystery #1) | 4 | 2203.9
+The Mysterious Affair at Styles (Hercule Poirot #1) | 4 | 2616.4
+The Silkworm (Cormoran Strike #2) | 5 | 2431.78
+The Girl You Lost | 5 | 1296.59
+Mrs. Houdini | 5 | 3191.38
+The Marriage of Opposites | 4 | 2962.44
+World Without End (The Pillars of the Earth #2) | 4 | 3478.34
+The Passion of Dolssa | 5 | 2987.76
+Voyager (Outlander #3) | 5 | 2222.89
+The Red Tent | 5 | 3762.13
+Between Shades of Gray | 5 | 2193.34
+Lost Among the Living | 4 | 2922.35
+A Spy's Devotion (The Regency Spies of London #1) | 5 | 1790.33
+The Secret Garden | 4 | 1590.94
+Little Women (Little Women #1) | 4 | 2961.38
+The Complete Stories and Poems (The Works of Edgar Allan Poe [Cameo Edition]) | 4 | 2825.29
+Shakespeare's Sonnets | 4 | 2179.63
+Untitled Collection: Sabbath Poems 2014 | 4 | 1505.48
+Poems That Make Grown Women Cry | 4 | 1497.04
+Les Fleurs du Mal | 5 | 3063.72
+The Collected Poems of W.B. Yeats (The Collected Works of W.B. Yeats #1) | 5 | 1626.81
+Booked | 5 | 1845.2
+Twenty Love Poems and a Song of Despair | 4 | 3265.22
+
+--- Q5: JOIN - top 3 rated books per category ---
+SELECT category_name, title, rating, price_inr
+        FROM (
+            SELECT
+                c.category_name AS category_name,
+                b.title AS title,
+                b.rating AS rating,
+                b.price_inr AS price_inr,
+                ROW_NUMBER() OVER (
+                    PARTITION BY c.category_name
+                    ORDER BY b.rating DESC, b.price_inr DESC
+                ) AS rn
+            FROM books b
+            JOIN categories c
+                ON b.category_id = c.category_id
+        )
+        WHERE rn <= 3
+        ORDER BY category_name, rn;
+
+category_name | title | rating | price_inr
+Classics | The Story of Hong Gildong | 4 | 4556.54
+Classics | Little Women (Little Women #1) | 4 | 2961.38
+Classics | The Complete Stories and Poems (The Works of Edgar Allan Poe [Cameo Edition]) | 4 | 2825.29
+Historical Fiction | A Flight of Arrows (The Pathfinders #2) | 5 | 5858.42
+Historical Fiction | While You Were Mine | 5 | 4359.26
+Historical Fiction | The Red Tent | 5 | 3762.13
+Mystery | The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1) | 5 | 5517.65
+Mystery | A Time of Torment (Charlie Parker #14) | 5 | 5100.92
+Mystery | What Happened on Beale Street (Secrets of the South Mysteries #2) | 5 | 2676.54
+Poetry | Out of Print: City Lights Spotlight No. 14 | 5 | 5659.02
+Poetry | Leave This Song Behind: Teen Poetry at Its Best | 5 | 5398.44
+Poetry | Quarter Life Poetry: Poems for the Young, Broke and Hangry | 5 | 5368.9
+Travel | 1,000 Places to See Before You Die | 5 | 2751.44
+Travel | A Year in Provence (Provence #1) | 4 | 6000.84
+Travel | Full Moon over Noahâs Ark: An Odyssey to Mount Ararat and Beyond | 4 | 5214.86
+
+=== JOIN comparison: pd.read_sql vs pd.merge (side-by-side) ===
+ sql_category_name                                                                     sql_title  sql_rating  sql_price_inr merge_category_name                                                                   merge_title  merge_rating  merge_price_inr
+          Classics                                                     The Story of Hong Gildong           4        4556.54            Classics                                                     The Story of Hong Gildong             4          4556.54
+          Classics                                                Little Women (Little Women #1)           4        2961.38            Classics                                                Little Women (Little Women #1)             4          2961.38
+          Classics The Complete Stories and Poems (The Works of Edgar Allan Poe [Cameo Edition])           4        2825.29            Classics The Complete Stories and Poems (The Works of Edgar Allan Poe [Cameo Edition])             4          2825.29
+Historical Fiction                                       A Flight of Arrows (The Pathfinders #2)           5        5858.42  Historical Fiction                                       A Flight of Arrows (The Pathfinders #2)             5          5858.42
+Historical Fiction                                                           While You Were Mine           5        4359.26  Historical Fiction                                                           While You Were Mine             5          4359.26
+Historical Fiction                                                                  The Red Tent           5        3762.13  Historical Fiction                                                                  The Red Tent             5          3762.13
+           Mystery      The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1)           5        5517.65             Mystery      The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1)             5          5517.65
+           Mystery                                        A Time of Torment (Charlie Parker #14)           5        5100.92             Mystery                                        A Time of Torment (Charlie Parker #14)             5          5100.92
+           Mystery             What Happened on Beale Street (Secrets of the South Mysteries #2)           5        2676.54             Mystery             What Happened on Beale Street (Secrets of the South Mysteries #2)             5          2676.54
+            Poetry                                    Out of Print: City Lights Spotlight No. 14           5        5659.02              Poetry                                    Out of Print: City Lights Spotlight No. 14             5          5659.02
+            Poetry                               Leave This Song Behind: Teen Poetry at Its Best           5        5398.44              Poetry                               Leave This Song Behind: Teen Poetry at Its Best             5          5398.44
+            Poetry                    Quarter Life Poetry: Poems for the Young, Broke and Hangry           5        5368.90              Poetry                    Quarter Life Poetry: Poems for the Young, Broke and Hangry             5          5368.90
+            Travel                                            1,000 Places to See Before You Die           5        2751.44              Travel                                            1,000 Places to See Before You Die             5          2751.44
+            Travel                                              A Year in Provence (Provence #1)           4        6000.84              Travel                                              A Year in Provence (Provence #1)             4          6000.84
+            Travel            Full Moon over Noahâs Ark: An Odyssey to Mount Ararat and Beyond           4        5214.86              Travel            Full Moon over Noahâs Ark: An Odyssey to Mount Ararat and Beyond             4          5214.86
+
+SQL JOIN result matches pd.merge result: True

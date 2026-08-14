@@ -1,0 +1,59 @@
+Class balance: {0: 0.6175478065241845, 1: 0.38245219347581555}
+Using a stratified split because survived is imbalanced (~38% positive) — a plain random split risks a test set with a meaningfully different positive rate, which would bias the evaluation metrics.
+
+--- Logistic Regression ---
+Confusion matrix:
+ [[96 14]
+ [25 43]]
+accuracy=0.781 precision=0.754 recall=0.632 f1=0.688 auc=0.826
+
+--- Decision Tree ---
+Confusion matrix:
+ [[97 13]
+ [20 48]]
+accuracy=0.815 precision=0.787 recall=0.706 f1=0.744 auc=0.821
+
+--- Random Forest ---
+Confusion matrix:
+ [[97 13]
+ [22 46]]
+accuracy=0.803 precision=0.780 recall=0.676 f1=0.724 auc=0.823
+
+=== Classifier comparison table ===
+                     accuracy  precision    recall        f1       auc
+Logistic Regression  0.780899   0.754386  0.632353  0.688000  0.826471
+Decision Tree        0.814607   0.786885  0.705882  0.744186  0.820655
+Random Forest        0.803371   0.779661  0.676471  0.724409  0.823195
+
+=== Imbalance handling comparison (Random Forest) ===
+
+--- Baseline (no handling) ---
+Confusion matrix:
+ [[97 13]
+ [22 46]]
+accuracy=0.803 precision=0.780 recall=0.676 f1=0.724 auc=0.823
+
+--- class_weight='balanced' ---
+Confusion matrix:
+ [[97 13]
+ [21 47]]
+accuracy=0.809 precision=0.783 recall=0.691 f1=0.734 auc=0.819
+SMOTE training-fold class counts before: {0: 439, 1: 272}
+SMOTE training-fold class counts after: {1: 439, 0: 439}
+                         accuracy  precision    recall        f1       auc
+Baseline (no handling)   0.803371   0.779661  0.676471  0.724409  0.823195
+class_weight='balanced'  0.808989   0.783333  0.691176  0.734375  0.818717
+SMOTE (train fold only)  0.786517   0.734375  0.691176  0.712121  0.822393
+Best F1 strategy: class_weight='balanced'
+
+=== GridSearchCV: Random Forest tuning ===
+Best params: {'clf__max_depth': 5, 'clf__max_features': 'sqrt', 'clf__n_estimators': 100}
+OOB score of best estimator: 0.8073136427566807
+
+=== Regression side-task: predicting fare ===
+MAE=21.14 RMSE=41.75 R2=0.347 AdjR2=0.324
+Residual spread ratio (high-pred / low-pred half) = 4.32 -> shows signs of heteroscedasticity
+
+=== Final comparison saved to model_comparison.json ===
+Recommendation: deploy 'Logistic Regression' — selected by highest ROC-AUC (0.826) while considering the full metric profile.
+Reloaded pipeline predicts identically to original on raw sample row: True

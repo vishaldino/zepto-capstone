@@ -1,0 +1,16 @@
+# Zepto Data & AI Platform — consolidated requirements for all 3 modules.
+# One requirements.txt for the whole repo (see root README for rationale).
+# support_assistant/ has its own requirements.txt too, since Module 3's
+# stack (FastAPI/LangGraph/ChromaDB/etc.) is heavier and independent of
+# modules 1-2 — see root README "Why two requirements files" note.
+
+requests
+beautifulsoup4
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+joblib
+sqlalchemy
